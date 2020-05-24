@@ -1,4 +1,4 @@
-##**MVP List**
+## **MVP List**
 
 ##  Welcome to EventSwipe, an Eventbrite clone which allows users to create and host events, buy tickets and browse events from the local area or otherwise.
 
