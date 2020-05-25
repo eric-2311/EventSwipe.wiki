@@ -25,7 +25,7 @@
 
 
 6. **Bookmarking Events**
-      * Account holders are able bookmark interested events.
+      * Account holders are able to bookmark interested events.
       * Account holders are able to view their bookmarked events.  
 
 
