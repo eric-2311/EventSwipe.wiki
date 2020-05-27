@@ -61,7 +61,7 @@
         endDate: 12/03/2020 8:00PM
        },
      ui: {
-       loading: true
+       loading: true/ false
      }
 }
        
