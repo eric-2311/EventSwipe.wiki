@@ -18,6 +18,7 @@
 | host_id | integer |not null, indexed, unique, foreign key |
 | title | string | not null, unique |
 | description | string | not null |
+| price | float | not null |
 | location | string | not null |
 | start_date | datetime | not null |
 | end_date | datetime | not null |
