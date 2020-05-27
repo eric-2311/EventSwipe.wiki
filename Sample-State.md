@@ -32,5 +32,9 @@
        hostId: 4,
        title: "EDC Las Vegas 2021",
        description: "EDCLV LETS MAKE SOME NOISE!",
+       price: 299.99,
+       location: Las Vegas, Nevada,
+       category: music
+       
        
        
