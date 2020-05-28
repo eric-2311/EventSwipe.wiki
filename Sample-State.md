@@ -33,7 +33,7 @@
        title: "EDC Las Vegas 2020",
        description: "EDCLV LETS MAKE SOME NOISE!",
        price: 299.99,
-       location: Las Vegas, Nevada,
+       location: "Las Vegas, Nevada",
        category: Music,
        startDate: 10/02/2020 8:00PM,
        endDate: 10/04/2020 4:00AM
@@ -44,7 +44,7 @@
        title: "Oktoberfest NYC",
        description: "Bottom's up!",
        price: 100.00,
-       location: New York City, New York,
+       location: "New York City, New York",
        category: Food & Drink,
        startDate: 09/18/2021 5:00PM,
        endDate: 10/04/2021 7:00AM
@@ -55,7 +55,7 @@
         title: "Toy Drive",
         description: "Donate your old toys for those in need!", 
         price: 0,
-        location: Hennepin County, Minnesota,
+        location: "Hennepin County, Minnesota",
         category: Charity & Causes,
         startDate: 12/01/2020 10:00AM,
         endDate: 12/03/2020 8:00PM
