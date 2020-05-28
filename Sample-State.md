@@ -60,8 +60,8 @@
         startDate: 12/01/2020 10:00AM,
         endDate: 12/03/2020 8:00PM
        },
-     ui: {
-       loading: true/ false
+  ui: {
+     loading: true/ false
      }
 }
        
