@@ -5,7 +5,7 @@
 1. **Hosting on Heroku**
 
 
-2. **Account Creation, Sign-In, and Demo/ Guest Login**
+2. **Account Creation, Sign-In, and Demo/ Guest Login (2 days)**
       * Users are able to create accounts, log in and logout.
       * Certain features can only be accessed when logged in.
       * Users can use a demo/ guest account to preview features.
